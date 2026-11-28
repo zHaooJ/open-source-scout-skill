@@ -157,9 +157,6 @@ Stars and unsupported scores do not replace suitability checks. Candidate counts
 | [docs/publishing.md](docs/publishing.md) | Repository publishing notes, in Chinese |
 | [CHANGELOG.md](CHANGELOG.md) | Changes to the package |
 
-## Acknowledgments
-
-Search depth, source roles, evidence reuse, and codebase comparison were informed by the [literature search](https://github.com/mikubaka88/CCFA-Skills/tree/main/ccf-literature-searcher) and [codebase selection](https://github.com/mikubaka88/CCFA-Skills/blob/main/ccf-research-engineer/references/codebase-and-implementation.md) materials in [CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills). The requirements interview and project selection rules were written independently. No installation of that repository is needed.
 
 ## License
 
