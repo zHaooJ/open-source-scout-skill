@@ -221,9 +221,6 @@ open-source-scout/
 
 请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。发布自己的仓库可参考[发布说明](docs/publishing.md)。
 
-## 设计参考
-
-检索深度、来源角色、证据复用和代码库比较思路参考了 [CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills) 中的[文献检索](https://github.com/mikubaka88/CCFA-Skills/tree/main/ccf-literature-searcher)与[代码库选型](https://github.com/mikubaka88/CCFA-Skills/blob/main/ccf-research-engineer/references/codebase-and-implementation.md)。需求访谈与开源项目选型规则独立编写，运行不依赖该仓库。
 
 ## 许可证
 
